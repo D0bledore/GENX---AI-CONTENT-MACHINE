@@ -1,0 +1,6 @@
+.env
+audio/
+output/
+nohup.out
+__pycache__/
+*.pyc
